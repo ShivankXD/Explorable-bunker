@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" role="img" aria-label="Explorable Bunker, shelter B-03 by ShivankXD">
+<defs>
+<pattern id="lines" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#b4c5c0" opacity=".08" fill="none"/></pattern>
+<pattern id="stripe" width="32" height="16" patternUnits="userSpaceOnUse" patternTransform="skewX(35)"><rect width="15" height="16" fill="#e2ab60"/></pattern>
+<linearGradient id="dark"><stop stop-color="#1d2222"/><stop offset="1" stop-color="#121819"/></linearGradient>
+<g id="bolt" fill="#363c38" stroke="#111615" stroke-width="2"><circle r="6"/><path d="M-3-3L3 3"/></g>
+<path id="tick" d="M0-80V-72" stroke="#88938d" stroke-width="2"/>
+</defs>
+<rect width="1200" height="195" rx="8" fill="url(#dark)"/><rect width="1200" height="195" fill="url(#lines)"/>
+<rect x="11" y="11" width="1178" height="173" rx="4" stroke="#566059" fill="none"/>
+<use href="#bolt" x="26" y="26"/><use href="#bolt" x="1174" y="26"/><use href="#bolt" x="26" y="169"/><use href="#bolt" x="1174" y="169"/>
+<g font-family="Consolas,monospace" font-weight="bold" letter-spacing="3">
+<rect x="56" y="38" width="92" height="14" fill="url(#stripe)"/>
+<text x="170" y="52" fill="#e6b879" font-size="19">B-03  /  UNDERGROUND SHELTER</text>
+<text x="54" y="125" font-family="Impact,Arial Narrow,Helvetica,sans-serif" font-size="74" letter-spacing="1" fill="#f1e8d4" textLength="796" lengthAdjust="spacingAndGlyphs">EXPLORABLE BUNKER</text>
+<text x="58" y="159" fill="#c5c5b9" font-size="17">A WEBGL EXPERIENCE BY SHIVANKXD</text>
+</g>
+<g transform="translate(1045 97)" stroke="#76817b" fill="none">
+<path d="M-117 0H117M0-86V86" stroke-dasharray="3 6"/>
+<circle r="65"/><circle r="71" stroke-dasharray="2 7"/>
+<use href="#tick" transform="rotate(0)"/><use href="#tick" transform="rotate(15)"/><use href="#tick" transform="rotate(30)"/><use href="#tick" transform="rotate(45)"/><use href="#tick" transform="rotate(60)"/><use href="#tick" transform="rotate(75)"/><use href="#tick" transform="rotate(90)"/><use href="#tick" transform="rotate(105)"/><use href="#tick" transform="rotate(120)"/><use href="#tick" transform="rotate(135)"/><use href="#tick" transform="rotate(150)"/><use href="#tick" transform="rotate(165)"/><use href="#tick" transform="rotate(180)"/><use href="#tick" transform="rotate(195)"/><use href="#tick" transform="rotate(210)"/><use href="#tick" transform="rotate(225)"/><use href="#tick" transform="rotate(240)"/><use href="#tick" transform="rotate(255)"/><use href="#tick" transform="rotate(270)"/><use href="#tick" transform="rotate(285)"/><use href="#tick" transform="rotate(300)"/><use href="#tick" transform="rotate(315)"/><use href="#tick" transform="rotate(330)"/><use href="#tick" transform="rotate(345)"/>
+<g stroke="#e7b06a" stroke-width="4"><circle r="51"/><circle r="10"/><path d="M10 0H51M-10 0H-51M5 9L26 44M-5-9L-26-44M5-9L26-44M-5 9L-26 44"/></g>
+<circle r="3" fill="#e7b06a"/></g></svg>
