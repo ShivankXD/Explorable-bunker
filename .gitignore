@@ -1,0 +1,15 @@
+node_modules/
+.baker/
+raw/*.bin
+tools/generated.mjs
+*.log
+
+.capture/
+review/
+raw/*
+!raw/cloth.json
+!raw/world.json
+!raw/assets.json
+*.zip
+Bunker-reference.png
+Bunker-build-prompt.md

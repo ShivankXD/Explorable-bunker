@@ -1,0 +1,17 @@
+# B-03 · Walkable shelter
+
+On this computer, double-click **Play B-03.cmd**. Keep the local server running while exploring. The launcher uses Node.js and opens http://127.0.0.1:5183/ in the default browser. If a server is already running there, the launcher reuses it. The game is also a static website. Serve the contents of **dist** over HTTP to play without the launcher. Browser security prevents direct file loading of the GLB in most browsers.
+
+Use a desktop browser with hardware acceleration and WebGL 2. Click the scene to capture the mouse and start the audio. Press Esc to release the mouse. Use the mouse or arrow keys to look around. Movement is grounded and the main doors stay closed.
+
+| Key | Action |
+| --- | --- |
+| W A S D | Walk |
+| Shift | Move faster |
+| C | Toggle crouch |
+| Hold right mouse | Inspect at higher magnification |
+| R | Return to the reference view |
+| M | Toggle audio |
+| Q | Cycle Auto, Native, Balanced and Performance |
+| F | Toggle FPS and internal render size |
+

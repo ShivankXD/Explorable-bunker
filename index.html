@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><link rel="icon" href="data:," /><title>B-03 · Underground shelter</title
+  ><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #14120e;
+      color: #fff5db;
+      overflow: hidden;
+      font: 12px system-ui;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+    button,
+    output {
+      position: fixed;
+      left: 50%;
+      bottom: 6%;
+      transform: translateX(-50%);
+      background: #16130edb;
+      border: 1px solid #dfbf8f77;
+      border-radius: 3px;
+      color: inherit;
+      padding: 12px 20px;
+      font: 600 11px system-ui;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    pre {
+      position: fixed;
+      top: 5px;
+      left: 15px;
+      background: #16130ecf;
+      padding: 8px;
+      pointer-events: none;
+    }
+    output {
+      bottom: 15%;
+      border: 0;
+    }
+    #credit {
+      position: fixed;
+      bottom: 1.6%;
+      left: 50%;
+      transform: translateX(-50%);
+      font: 500 11px system-ui;
+      letter-spacing: 0.08em;
+      color: #fff2db;
+      text-shadow:
+        0 1px 3px #000,
+        0 0 6px #14120e;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    #credit:hover {
+      text-decoration: underline;
+    }
+    #cue[hidden] + #credit {
+      display: none;
+    }
+    button:hover {
+      background: #33271c;
+    }</style
+  ><button id="cue" disabled>Loading B-03</button
+  ><a
+    id="credit"
+    href="https://github.com/ShivankXD/Explorable-bunker"
+    target="_blank"
+    rel="noopener"
+    >By ShivankXD · Made with GPT 6.3 Astra</a
+  ><output hidden></output>
+  <pre hidden></pre>
+  <script type="module" src="/src/main.ts"></script>
+</html>
