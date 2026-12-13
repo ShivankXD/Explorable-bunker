@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Bahnschrift,85,&H00EEF3FE,&H00000000,&H700B0805,&H800B0805,-1,0,0,0,100,100,2,0,1,1,2,7,0,0,0,1
+Style: Tag,Consolas,30,&H00A0D1FF,&H00000000,&H550E0B06,&H800B0805,-1,0,0,0,100,100,3,0,1,1,1,7,0,0,0,1
+Style: Sub,Segoe UI,34,&H00E4EBF7,&H00000000,&H550E0B06,&H800B0805,0,0,0,0,100,100,0,0,1,1,2,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:05.00,Tag,,0,0,0,,{\fad(550,690)\pos(104,795)\p1\bord0\shad0}m 0 0 l 4 0 4 172 0 172
+Dialogue: 1,0:00:00.25,0:00:05.00,Tag,,0,0,0,,{\fad(550,690)\pos(137,789)}B-03    /    SHELTER TOUR
+Dialogue: 1,0:00:00.40,0:00:05.00,Head,,0,0,0,,{\fad(660,690)\pos(131,827)}Explorable Bunker
+Dialogue: 1,0:00:00.75,0:00:05.00,Sub,,0,0,0,,{\fad(660,690)\pos(138,926)}A project by ShivankXD
+Dialogue: 0,0:01:19.20,0:01:24.80,Tag,,0,0,0,,{\fad(520,600)\pos(104,780)\p1\bord0\shad0}m 0 0 l 4 0 4 192 0 192
+Dialogue: 1,0:01:19.20,0:01:24.80,Tag,,0,0,0,,{\fad(520,600)\pos(137,774)}B-03    /    PROJECT CREDITS
+Dialogue: 1,0:01:19.30,0:01:24.80,Head,,0,0,0,,{\fad(520,600)\pos(133,815)\fs55}Explorable Bunker by ShivankXD
+Dialogue: 1,0:01:19.45,0:01:24.80,Sub,,0,0,0,,{\fad(520,600)\pos(137,881)}Made with GPT 6.3 Astra
+Dialogue: 1,0:01:19.55,0:01:24.80,Sub,,0,0,0,,{\fad(520,600)\pos(137,933)\fs28}https://github.com/ShivankXD/Explorable-bunker
