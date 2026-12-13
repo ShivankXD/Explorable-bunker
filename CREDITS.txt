@@ -1,0 +1,73 @@
+# B-03 assets and credits
+
+B-03 is a reconstruction of the supplied Bunker-reference.png. The reference is used for visual review only. The scene, props, original printed artwork, fabric surfaces, sounds and lighting were created for this project. Small photos on the board show earlier browser captures of this room.
+
+The map uses Natural Earth 1:110m country geometry, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+## Texture sources
+
+Surface maps were assembled from the following CC0 Poly Haven assets. They were retinted, blended, packed or otherwise adjusted for this room.
+https://polyhaven.com/license
+
+- Dirty Concrete by Rob Tuytel  https://polyhaven.com/a/dirty_concrete
+- Cracked Concrete Wall by Dimitrios Savva, Rico Cilliers  https://polyhaven.com/a/cracked_concrete_wall
+- Concrete Floor Worn 02 by Dimitrios Savva  https://polyhaven.com/a/concrete_floor_worn_02
+- Metal Plate 02 by Rob Tuytel  https://polyhaven.com/a/metal_plate_02
+- Green Metal Rust by Rob Tuytel  https://polyhaven.com/a/green_metal_rust
+- Rusty Metal 04 by Amal Kumar  https://polyhaven.com/a/rusty_metal_04
+- Rusty Metal 02 by Rob Tuytel  https://polyhaven.com/a/rusty_metal_02
+- Rusty Painted Metal by Amal Kumar  https://polyhaven.com/a/rusty_painted_metal
+- Denim Fabric 03 by colormass, Rico Cilliers  https://polyhaven.com/a/denim_fabric_03
+- Wood Table Worn by Dimitrios Savva, Rico Cilliers  https://polyhaven.com/a/wood_table_worn
+- Brown Leather by Rob Tuytel  https://polyhaven.com/a/brown_leather
+
+## three
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+## meshoptimizer
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
