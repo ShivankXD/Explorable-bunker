@@ -21,7 +21,7 @@ function open() {
 http
   .createServer((req, res) => {
     const path = req.url.split('?')[0].slice(1) || 'index.html'
-    if (!/^(assets\/)?[\w.-]+$/.test(path) || !types[extname(path)])
+    if (!/^((assets|mobile)\/)?[\w.-]+$/.test(path) || !types[extname(path)])
       return res.writeHead(404).end()
     const f = new URL('dist/' + path, import.meta.url)
     const info = statSync(f, { throwIfNoEntry: false })
@@ -43,4 +43,5 @@ http
     process.exitCode = 1
   })
   .listen(port, host, open)
+
 

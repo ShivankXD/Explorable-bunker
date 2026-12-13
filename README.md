@@ -39,7 +39,9 @@ Start at the lantern. Watch the radio needle move under the cyan digits, then fo
 
 ## Controls
 
-Use a desktop browser with WebGL 2 and hardware acceleration. Click the scene to capture the mouse and start the sound. The room is open for free exploration. The doors stay closed.
+**On a phone**, turn sideways and tap **Tap to explore**. Drag on the left to walk and swipe on the right to look. Tap Crouch or Zoom to toggle them. Reset returns you to the entrance. If a messaging app blocks 3D graphics, open the link in Safari or Chrome.
+ 
+**On desktop**, use a browser with WebGL 2 and hardware acceleration. Click the scene to capture the mouse and start the sound. The room is open for free exploration. The doors stay closed.
 
 | Input | Action | Input | Action |
 | --- | --- | --- | --- |
@@ -91,4 +93,5 @@ Open [localhost on port 5183](http://127.0.0.1:5183/). For development, run `npm
 **Explorable Bunker by ShivankXD** · https://github.com/ShivankXD/Explorable-bunker
 
 Keep this credit visible when sharing or publishing covered work, including modified versions, screenshots and videos. Retain the [attribution license](LICENSE) in source and build distributions. See [asset credits](CREDITS.txt) for third-party materials and their separate terms.
+
 
