@@ -1,3 +1,4 @@
+import {stick} from './mobile'
 import * as T from 'three'
 type Collider = {
   x: number
@@ -121,13 +122,13 @@ export function controller(
     const theta = cam.rotation.y,
       s = Math.sin(theta),
       c = Math.cos(theta)
-    const x = key('KeyD') - key('KeyA'),
-      z = key('KeyS') - key('KeyW')
+    const x = key('KeyD') - key('KeyA') + stick.x,
+      z = key('KeyS') - key('KeyW') + stick.z
     const low = crouch || (pos.y < 1.48 && overlap(1.695, false))
     pos.y = T.MathUtils.damp(pos.y, low ? 0.764 : 1.51, 14, dt)
     dir
       .set(x * c + z * s, 0, z * c - x * s)
-      .normalize()
+      .clampLength(0,1)
       .multiplyScalar(
         low ? 1.18 : key('ShiftLeft') || key('ShiftRight') ? 3.51 : 1.942,
       )
@@ -158,7 +159,7 @@ export function controller(
     }
     return Math.hypot(prevX - pos.x, prevZ - pos.z)
   }
-  return { tick, restore, clear, check: () => overlap(pos.y + 0.173, false) }
+  return { tick, restore, clear,toggle:()=>{crouch=!crouch},zoom:(active:boolean)=>{zoom=active}, check: () => overlap(pos.y + 0.173, false) }
 }
 export function acoustics(cam: T.PerspectiveCamera) {
   let ctx: AudioContext,
@@ -253,3 +254,4 @@ export function acoustics(cam: T.PerspectiveCamera) {
     },
   }
 }
+

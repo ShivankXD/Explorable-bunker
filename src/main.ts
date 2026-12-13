@@ -1,3 +1,5 @@
+import './mobile.css'
+import {mobile,touch} from './mobile'
 import * as T from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
@@ -33,6 +35,7 @@ async function main() {
   renderer.info.autoReset = false
   const canvas = renderer.domElement
   document.body.appendChild(canvas)
+  canvas.addEventListener("webglcontextlost",()=>{cue.hidden=false;cue.disabled=false;cue.textContent="Graphics paused · Tap to reload";cue.onclick=()=>location.reload()})
   const [{ scene: room }, { solid, lights }] = await Promise.all([
     new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('./room.glb'),
     fetch('./room.json').then((r) => r.json()),
@@ -101,7 +104,12 @@ async function main() {
   renderer.getContext().finish()
   const locked = () => document.pointerLockElement === canvas
   function enter() {
-    audio.init()
+    try{audio.init()}catch{} 
+    if(mobile){
+      if(!document.getElementById("controls"))touch(cam,canvas,player.restore,audio.toggle,player.toggle,player.zoom)
+      cue.hidden=true
+      return
+    }
     if (!locked())
       try {
         canvas.requestPointerLock()?.catch(() => {
@@ -118,12 +126,12 @@ async function main() {
   })
   cue.disabled = false
   cue.hidden = review
-  cue.textContent = 'Click to explore'
+  cue.textContent = mobile ? 'Tap to explore' : 'Click to explore'
   cue.title =
     'WASD walk · Shift run · C crouch · Hold right click to zoom · R reset · M mute · Q quality · F stats · Esc release'
   cue.onclick = enter
   canvas.onclick = () => {
-    if (!locked()) enter()
+    if (!locked() && !cue.hidden) enter()
   }
   window.addEventListener('keydown', (e) => {
     if (e.repeat) return
@@ -242,5 +250,6 @@ async function main() {
 }
 main().catch((e) => {
   console.error(e)
-  cue.textContent = 'Unable to load B-03 · Reload with WebGL 2 enabled'
+  cue.disabled=false; cue.textContent="Tap to retry · WebGL 2 required"; cue.onclick=()=>location.reload()
 })
+

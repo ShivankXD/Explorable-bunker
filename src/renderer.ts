@@ -1,3 +1,4 @@
+import {mobile} from './mobile'
 import { atmosphere } from './haze'
 import * as T from 'three'
 const vertexShader = `
@@ -184,15 +185,16 @@ export async function pipeline(
   })
   await Promise.all(
     [...names].map(async (id) => {
-      const t = await new T.TextureLoader().loadAsync('./' + id + '.webp')
+      const lite = mobile && 'atlas baked cloth clothP dial exit floor floorP hide hideP iron ironP monitor note paint paintP plaster plasterP red redP rug rust rustP steel steelP stripe tag wall wallP wood woodP'.split(' ').includes(id)
+ const t = await new T.TextureLoader().loadAsync((lite?'./mobile/':'./')+id+'.webp')
       if (id === 'baked') t.flipY = false
       t.anisotropy = id === 'baked' ? 1 : 8
       if (id !== 'baked') t.wrapS = t.wrapT = T.RepeatWrapping
       texs[id] = t
     }),
   )
-  const target = new T.WebGLCubeRenderTarget(256, {
-    type: T.HalfFloatType,
+  const target = new T.WebGLCubeRenderTarget(mobile?128:256, {
+    type: renderer.extensions.has("EXT_color_buffer_float") ? T.HalfFloatType : T.UnsignedByteType,
     generateMipmaps: true,
     minFilter: T.LinearMipMapLinearFilter,
   })
@@ -261,15 +263,15 @@ export async function pipeline(
   shared.probe.value = target.texture
   shared.probeOn.value = 1
   const rt = new T.WebGLRenderTarget(1, 1, {
-    type: T.HalfFloatType,
+    type: renderer.extensions.has("EXT_color_buffer_float") ? T.HalfFloatType : T.UnsignedByteType,
     depthBuffer: true,
-    samples: 2,
+    samples: mobile?0:2,
   })
   rt.depthTexture = new T.DepthTexture(1, 1)
   const post = new T.Scene(),
     flat = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1)
   const tone = new T.ShaderMaterial({
-    defines: { SAMPLES: 12 },
+    defines: { SAMPLES: mobile?4:12 },
     uniforms: {
       img: { value: rt.texture },
       depth: { value: rt.depthTexture },
@@ -303,3 +305,4 @@ export async function pipeline(
     rt,
   }
 }
+
